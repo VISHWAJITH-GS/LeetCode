@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0079-word-search](https://github.com/VISHWAJITH-GS/LeetCode/tree/master/0079-word-search) |
+| [0118-pascals-triangle](https://github.com/VISHWAJITH-GS/LeetCode/tree/master/0118-pascals-triangle) |
 ## Backtracking
 |  |
 | ------- |
@@ -45,4 +46,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0079-word-search](https://github.com/VISHWAJITH-GS/LeetCode/tree/master/0079-word-search) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0118-pascals-triangle](https://github.com/VISHWAJITH-GS/LeetCode/tree/master/0118-pascals-triangle) |
 <!---LeetCode Topics End-->
