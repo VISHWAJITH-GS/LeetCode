@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/VISHWAJITH-GS/LeetCode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/VISHWAJITH-GS/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 ## String
 |  |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/VISHWAJITH-GS/LeetCode/tree/master/0001-two-sum) |
 | [0079-word-search](https://github.com/VISHWAJITH-GS/LeetCode/tree/master/0079-word-search) |
 | [0118-pascals-triangle](https://github.com/VISHWAJITH-GS/LeetCode/tree/master/0118-pascals-triangle) |
 ## Backtracking
